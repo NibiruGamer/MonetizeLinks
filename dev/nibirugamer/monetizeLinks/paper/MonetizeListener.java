@@ -122,14 +122,14 @@ public final class MonetizeListener extends JavaPlugin implements Listener {
 
 
         if(configuration.getString("linkvertise_api_key").isEmpty()){
-            String toconvert = "https://nibirugamer.dev/api/lv.php?a="
+            String toconvert = "https://nibirugamer.dev/lv.php?a="
                     + "46254" + "?s=" + encodedm;
             return shortenWithUlvis(toconvert);
 
         }
 
         if(configuration.getString("linkvertise_api_key").equals("00000")){
-            String toconvert = "https://nibirugamer.dev/api/lv.php?a="
+            String toconvert = "https://nibirugamer.dev/lv.php?a="
                     + "46254" + "?s=" + encodedm;
             return shortenWithUlvis(toconvert);
         }
